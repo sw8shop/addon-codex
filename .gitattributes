@@ -1,0 +1,2 @@
+# The program reads its prompt files with these line endings, also from a clone on Windows.
+* text=auto eol=lf

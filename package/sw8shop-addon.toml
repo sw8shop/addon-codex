@@ -1,0 +1,29 @@
+manifest_version = 18
+id = "codex"
+name = "Codex"
+version = "0.1.28"
+description = "Runs OpenAI Codex as an agent and plans new projects"
+
+[agent]
+command = ["bin/sw8shop-codex"]
+plan = true
+clone = true
+send_now = true
+search = true
+usage = true
+compact = true
+auto_compact = true
+chat = "beside"
+history = true
+read = true
+update = true
+calls = "The sound goes to OpenAI with your Codex login."
+
+[setup]
+title = "Codex account"
+command = ["bin/sw8shop-codex", "setup"]
+
+[[agent.controls]]
+id = "sign_in"
+title = "Sign in"
+setup = true
